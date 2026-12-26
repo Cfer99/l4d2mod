@@ -1,0 +1,24 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "modle2024/Kyuu/Syou/HuaHuo/KeAi/Nie/Avatar_Sparkle_00_Hair_Color"
+	"$lightwarptexture" 	"modle2024/Kyuu/Syou/HuaHuo/KeAi/Nie/basewarp"
+	$nocull 1
+	$nodecal 1
+	$phong "1"
+	//根据base材质反射颜色
+	//$phongalbedotint "1"
+	//$halflambert "1"
+	//$alphatest 1
+	//$allowalphatocoverage 1
+	//默认开启自发光
+	$selfillum 1
+	//=================
+	$PhongExponent "12"
+	$phongfresnelranges	"[1 .1 .1]"
+	//亮度
+	$phongboost	"0.02"
+	$alphatestreference 0.1
+	$rimlight               1
+	$rimlightexponent       3
+	$rimlightboost          4
+}
